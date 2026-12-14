@@ -1,0 +1,27 @@
+{
+  "name": "com.bitmotor.praxis",
+  "version": "0.1.0",
+  "displayName": "Praxis",
+  "description": "AI-assisted authoring framework for Unity projects. Research stage.",
+  "unity": "2022.3",
+  "keywords": [
+    "ai",
+    "codegen",
+    "editor",
+    "framework",
+    "pipeline"
+  ],
+  "author": {
+    "name": "BitMotor",
+    "url": "https://github.com/BitMotor1256"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Hello Praxis",
+      "description": "最小可运行示例",
+      "path": "Samples~/HelloPraxis"
+    }
+  ]
+}
